@@ -126,3 +126,18 @@ code {
   gap: 10px;
   padding: 10px;
 }
+
+.card2 {
+  border: 2px solid blanchedalmond;
+  padding: 10px;
+  border-radius: 15px;
+  background-color: #c084fc;
+}
+
+.display-flex {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  font-weight: bold;
+  gap: 30px
+}
